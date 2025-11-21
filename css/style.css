@@ -1,0 +1,106 @@
+
+:root{
+    --primario: #ff80b3;
+    --secundario: #ffd6e7;
+    --texto: #222;
+    --fondo: #fff;
+}
+
+
+body{
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    color: var(--texto);
+    background: var(--fondo);
+}
+
+
+.navbar{
+    background-color: var(--secundario) !important;
+}
+.navbar-brand{
+    font-weight: 800;
+    color: #d63384 !important;
+}
+
+
+.hero{
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+}
+.hero-overlay{
+    background: rgba(0,0,0,0.45);
+    padding: 2rem;
+    border-radius: 8px;
+    text-align:center;
+}
+
+.hero h1{
+    color: #fff;
+    font-size: 2.4rem;
+    margin:0;
+}
+
+
+.promo-banner{
+    background: linear-gradient(90deg, rgba(255,128,179,0.12), rgba(255,214,231,0.12));
+    border: 1px dashed rgba(255,128,179,0.3);
+    padding: 1rem;
+    border-radius: 8px;
+    text-align:center;
+}
+
+
+.card{
+    border-radius: 12px;
+    overflow:hidden;
+}
+.card img{
+    height: 180px;
+    object-fit: cover;
+}
+
+
+footer{
+    background: #222;
+    color: #fff;
+    padding: 1rem 0;
+}
+
+
+@media (max-width: 767.98px){
+    .hero{
+        height: 45vh;
+    }
+    .hero h1{
+        font-size: 1.6rem;
+    }
+
+    
+    .ocultar-en-movil{
+        display: none !important;
+    }
+}
+
+
+.text-truncate-2 {
+  display: -webkit-box;
+  
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+
+.btn-camm{
+    background: var(--primario);
+    border: none;
+    color: white;
+}
+.btn-camm:focus, .btn-camm:hover{
+    filter: brightness(0.95);
+}
+
